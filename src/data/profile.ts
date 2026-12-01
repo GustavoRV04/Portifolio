@@ -9,5 +9,5 @@ export const profile = {
   portraitImage: null as string | null,
   heroVideo: null as string | null,
   summary:
-    "Estudante de Análise e Desenvolvimento de Sistemas em transição para Engenharia e Desenvolvimento de Software, com experiência prática em suporte e infraestrutura de redes.",
+    "Estudante de ADS no Senac-RS, em Porto Alegre. Meu objetivo de trabalhar com desenvolvimento vem de antes da faculdade; atualmente atuo na área de redes.",
 };

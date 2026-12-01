@@ -16,7 +16,7 @@ export function SiteHeader() {
       <div className="header-inner">
         <Link href="/" className="brand" aria-label="Ir para a página inicial">
           <Terminal size={20} />
-          <strong>DEV<span>.SYS</span></strong>
+          <strong>GUSTAVO<span>.DEV</span></strong>
         </Link>
         <nav className="main-nav" aria-label="Navegação principal">
           {links.map((link) => (

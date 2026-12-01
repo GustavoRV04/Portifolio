@@ -21,8 +21,8 @@ export default async function ProjectDetailsPage({ params }: ProjectDetailsProps
         {project.technologies.map((technology) => <span key={technology}>{technology}</span>)}
       </div>
       <div className="detail-actions">
-        {project.liveUrl ? <a className="button button-primary" href={project.liveUrl}>Abrir aplicação</a> : null}
-        {project.repositoryUrl ? <a className="button button-secondary" href={project.repositoryUrl} target="_blank" rel="noreferrer">Ver repositório</a> : null}
+        {project.liveUrl ? <a className="button button-primary" href={project.liveUrl} target="_blank" rel="noopener noreferrer">Abrir aplicação</a> : null}
+        {project.repositoryUrl ? <a className="button button-secondary" href={project.repositoryUrl} target="_blank" rel="noopener noreferrer">Ver repositório</a> : null}
       </div>
     </main>
   );

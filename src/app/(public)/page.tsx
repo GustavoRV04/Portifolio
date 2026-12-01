@@ -1,29 +1,14 @@
 import Link from "next/link";
-import { ArrowRight, Download, Rocket } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { projects } from "@/data/projects";
-import { profile } from "@/data/profile";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { HeroSection } from "@/components/sections/HeroSection";
 
 export default function HomePage() {
   return (
     <main>
-      <section className="hero">
-        <div className="container hero-inner">
-          <div className="availability"><span />Disponível para estágio ou júnior <b>|</b> {profile.location}</div>
-          <p className="hero-eyebrow">// ARQUITETURA DE SISTEMAS &amp; ENGENHARIA MODERNA</p>
-          <h1>{profile.role}</h1>
-          <p className="hero-summary">{profile.summary}</p>
-          <div className="hero-actions">
-            <Link href="/projetos" className="button button-primary">
-              <Rocket size={18} /> Explorar projetos
-            </Link>
-            <Link href="/sobre" className="button button-secondary">
-              <Download size={18} /> Conhecer trajetória
-            </Link>
-          </div>
-        </div>
-      </section>
+      <HeroSection />
 
       <section className="container content-section">
         <div className="metrics-grid">

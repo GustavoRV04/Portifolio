@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Github } from "lucide-react";
 import type { Project } from "@/types/project";
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -17,8 +17,20 @@ export function ProjectCard({ project }: { project: Project }) {
             <span key={technology}>{technology}</span>
           ))}
         </div>
+        <div className="project-card-actions">
+          {project.liveUrl ? (
+            <a href={project.liveUrl} target="_blank" rel="noopener noreferrer">
+              Acessar projeto <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
+          ) : null}
+          {project.repositoryUrl ? (
+            <a href={project.repositoryUrl} target="_blank" rel="noopener noreferrer">
+              Código-fonte <Github size={14} aria-hidden="true" />
+            </a>
+          ) : null}
+        </div>
         <Link className="project-link" href={`/projetos/${project.slug}`}>
-          Inspecionar <ArrowUpRight size={15} />
+          Detalhes <ArrowUpRight size={15} aria-hidden="true" />
         </Link>
       </div>
     </article>

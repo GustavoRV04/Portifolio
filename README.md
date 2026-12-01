@@ -4,7 +4,7 @@ Portfólio pessoal de engenharia de software desenvolvido com Next.js, React, Ty
 
 ## Estado atual
 
-Estrutura inicial da aplicação, tipagem e pastas públicas. O conteúdo visual ainda não foi implementado.
+Portfólio responsivo com páginas de início, projetos, tecnologias, sobre e contato. Os dados editáveis estão separados em `src/data`; os componentes compartilhados ficam em `src/components`.
 
 ## Tecnologias planejadas
 
@@ -45,7 +45,19 @@ tests/                   # Testes futuros
 
 ## Preparação no computador pessoal
 
-Consulte `docs/downloads-needed.md` antes da instalação. Nenhuma ferramenta foi instalada no computador usado nesta etapa.
+Consulte `docs/downloads-needed.md` para preparar outro computador. Para iniciar localmente, instale as dependências (`npm install`) e execute `npm run dev`.
+
+### Foto do perfil
+
+Adicione a foto em `public/images/profile/` e atualize `portraitImage` em `src/data/profile.ts` com o caminho público, por exemplo `/images/profile/gustavo.webp`. Enquanto estiver `null`, o início exibe um placeholder.
+
+### Vídeo de fundo do início
+
+Adicione um MP4 otimizado em `public/videos/` e atualize `heroVideo` em `src/data/profile.ts`, por exemplo `/videos/portfolio-showreel.mp4`. O vídeo é opcional, sem áudio e limitado ao fundo do hero; um overlay escuro preserva a legibilidade do texto. Enquanto estiver `null`, o hero mantém o fundo estático.
+
+### Conteúdo das tecnologias
+
+Atualize a matriz e as descrições em `src/data/technologies.ts`. As categorias e os níveis aceitos estão definidos em `src/types/technology.ts`.
 
 ## Comandos quando as dependências estiverem instaladas
 

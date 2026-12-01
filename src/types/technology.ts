@@ -1,8 +1,9 @@
-export type TechnologyCategory = "frontend" | "backend" | "database" | "devops" | "tools";
+export type TechnologyCategory = "languages" | "frontend" | "backend" | "database" | "devops" | "tools";
 
 export type Technology = {
   name: string;
   category: TechnologyCategory;
-  icon?: string;
+  description: string;
+  context: string;
   level?: "fundamental" | "intermediário" | "avançado";
 };

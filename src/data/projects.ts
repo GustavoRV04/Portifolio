@@ -10,6 +10,7 @@ export const projects: Project[] = [
     technologies: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL"],
     repositoryUrl: "https://github.com/GustavoRV04/rocha-adv",
     liveUrl: "https://rocha-adv.vercel.app",
+    coverImage: "/images/projects/rocha-adv-01.png",
     featured: true,
   },
   {
@@ -21,6 +22,7 @@ export const projects: Project[] = [
     technologies: ["React", "JavaScript", "Vite", "Python"],
     repositoryUrl: "https://github.com/GustavoRV04/calculadora-precos",
     liveUrl: "https://calculadora-precos-nine.vercel.app",
+    coverImage: "/images/projects/lucro-certo-01.png",
     featured: true,
   },
   {
@@ -32,6 +34,7 @@ export const projects: Project[] = [
     technologies: ["React", "TypeScript", "Vite", "ASP.NET Core"],
     repositoryUrl: "https://github.com/GustavoRV04/BeachTennis-Front",
     liveUrl: "https://beach-tennis-front-pink.vercel.app",
+    coverImage: "/images/projects/beach-tennis-01.png",
     featured: true,
   },
 ];

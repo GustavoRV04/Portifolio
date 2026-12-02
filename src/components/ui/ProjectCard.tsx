@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Github } from "lucide-react";
 import type { Project } from "@/types/project";
@@ -6,6 +7,15 @@ export function ProjectCard({ project }: { project: Project }) {
   return (
     <article className="project-card">
       <div className="project-card-media">
+        {project.coverImage ? (
+          <Image
+            src={project.coverImage}
+            alt={`Captura de tela do projeto ${project.title}`}
+            fill
+            sizes="(max-width: 680px) 100vw, (max-width: 980px) 50vw, 33vw"
+            className="project-card-image"
+          />
+        ) : null}
         <span>PROJETO</span>
       </div>
       <div className="project-card-body">

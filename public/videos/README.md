@@ -1,8 +1,7 @@
 # Vídeos
 
-Coloque demonstrações curtas do portfólio nesta pasta. Prefira MP4 (H.264) e WebM quando houver uma alternativa mais leve.
+Os vídeos de demonstração dos projetos ficam nesta pasta em MP4/H.264, sem áudio. Cada página de detalhes os exibe em loop como fundo escurecido do cabeçalho.
 
-O vídeo de fundo do topo é opcional e ficará restrito à seção hero. Quando estiver pronto,
-adicione um vídeo otimizado, sem áudio, em `public/videos/` e preencha `heroVideo` em
-`src/data/profile.ts`, por exemplo: `/videos/portfolio-showreel.mp4`. O site mantém o
-fundo escuro atual enquanto `heroVideo` estiver como `null`.
+Os arquivos originais MKV estão guardados em `assets/video-originals/`. Para atualizar ou adicionar um vídeo, coloque a versão MP4 nesta pasta e ajuste `detailVideo` e, se necessário, `coverImage` no projeto correspondente em `src/data/projects.ts`.
+
+O vídeo geral do topo da página inicial continua opcional: adicione um MP4 em `public/videos/` e configure `heroVideo` em `src/data/profile.ts`.

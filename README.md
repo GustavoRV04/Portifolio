@@ -39,6 +39,9 @@ public/
     ├── profile/
     └── projects/
 
+assets/
+└── video-originals/    # Gravações MKV originais; não são publicadas como arquivos estáticos
+
 docs/                    # Documentação operacional
 tests/                   # Testes futuros
 ```

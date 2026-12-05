@@ -7,5 +7,6 @@ export type Project = {
   repositoryUrl?: string;
   liveUrl?: string;
   coverImage?: string;
+  detailVideo?: string;
   featured: boolean;
 };

@@ -11,6 +11,7 @@ export const projects: Project[] = [
     repositoryUrl: "https://github.com/GustavoRV04/rocha-adv",
     liveUrl: "https://rocha-adv.vercel.app",
     coverImage: "/images/projects/rocha-adv-01.png",
+    detailVideo: "/videos/rocha-adv.mp4",
     featured: true,
   },
   {
@@ -23,6 +24,7 @@ export const projects: Project[] = [
     repositoryUrl: "https://github.com/GustavoRV04/calculadora-precos",
     liveUrl: "https://calculadora-precos-nine.vercel.app",
     coverImage: "/images/projects/lucro-certo-01.png",
+    detailVideo: "/videos/lucro-certo.mp4",
     featured: true,
   },
   {
@@ -35,6 +37,7 @@ export const projects: Project[] = [
     repositoryUrl: "https://github.com/GustavoRV04/BeachTennis-Front",
     liveUrl: "https://beach-tennis-front-pink.vercel.app",
     coverImage: "/images/projects/beach-tennis-01.png",
+    detailVideo: "/videos/beach-tennis.mp4",
     featured: true,
   },
 ];
